@@ -1,4 +1,4 @@
-If you are a returning player, importing a new instance will cause you to lose your old instance's xaero folder and options. To recover them, you will need to manually re-add your files to your new instance and connect your imported Xaero's maps to the automatically generated map that is created upon launching a fresh instance.
+If you are a returning player, importing a new instance will cause you to lose your old instance's Xaero folder and options. To recover them, you will need to manually re-add your files to your new instance by replacing the newly-generated one that is made during the first time you launch your instance.
 
 # How To Transfer Old Xaero's Minimap/World Map Data To A New Instance
 1. Open the minimap settings by pressing "N"
