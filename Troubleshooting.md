@@ -1,4 +1,4 @@
-Most issues that occur after installation are usually client-side and can be fixed on your own. Before you panic, please check below if you encounter an issue after installment.
+Most issues that occur after installation are usually client-side and can be fixed on your own. Before you panic, please check the commonly encountered issues below if you're having trouble with the instance after installment.
 
 ### Why are my waypoints missing?
 You need to put your xaero folder from your old client-side instances into your updated client-side instance; just copy and paste the xaero folder and replace the one generated in your updated instance → this will allow you to access your waypoints regardless of IP mismatch
