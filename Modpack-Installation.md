@@ -1,3 +1,5 @@
+The Wolfden Cobblemon server has been originally using Modrinth to import and run updated modded instances, but transition towards Prism Launcher is highly encouraged since it allows modpacks to stay linked to your instance even if you modify its version, configs, or files.
+ 
 # How to Install Modpack (Prism Launcher)
 1. Download Prism Launcher from https://prismlauncher.org/ 
 2. Download the **“COBBLEVERSE 1.7.42 [JULY 2026] PLAYER COPY.zip”** file from the Google drive link
