@@ -4,7 +4,7 @@ You need to put your xaero folder from your old client-side instances into your 
 ### Why can’t I teleport to my waypoints even though they’re in my waypoint directory?
 You need to transfer the waypoints from your Any Address directory to your CURRENT server directory using the waypoint settings
 ### Why am I still unable to teleport even though my waypoints are in the right place?
-You might need to check your teleport command → go to N → Options → Default Teleport Command → it needs to be /ktp [insert player name] {x} {y} {z}
+You might need to check your teleport command → go to N → Options → Default Teleport Command → it needs to be: `/ktp [insert player name] {x} {y} {z}`
 ### Why are all of the blocks and stuff weird/messed up?
 Version mismatch → make sure your files are the EXACT SAME as the ones in the server and you didn’t add any extra on your own
 ### I keep getting an error every time I try TPing to a specific coordinate on the map!
