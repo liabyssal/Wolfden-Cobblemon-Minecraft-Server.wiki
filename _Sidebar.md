@@ -1,9 +1,9 @@
-### Getting Started
+# Getting Started
 * [[Home]]
 
 * [[Troubleshooting]]
 
-### Guides
+# General Guides
 * [[Modpack Installation]]
 
 * [[Data Transfer]]
