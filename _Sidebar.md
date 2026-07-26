@@ -9,5 +9,5 @@
 * [[Troubleshooting]]
 
 # Server Lore
-* [[Gym Leaders]]
+* [[Gym Leaders]]  
 
