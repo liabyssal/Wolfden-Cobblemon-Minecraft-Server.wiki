@@ -1,5 +1,6 @@
 # Getting Started
 * [[Home]]
+* [[Gym Leaders]]
 
 * [[Troubleshooting]]
 
