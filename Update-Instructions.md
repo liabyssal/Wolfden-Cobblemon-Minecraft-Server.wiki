@@ -3,7 +3,7 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 1. Right-click your original modded instance on Prism and select "Edit"
 2. Select the Modrinth tab so that the Cobbleverse modpack page is on your screen
 3. On the "Update to version" drop-down menu, select the LATEST update at the very top of the list, then click "Update Pack"
-4. Make sure the Fabric loader version is 0.19.5
+4. Make sure the Fabric loader version is **0.19.5**
 5. Delete any mods that are listed in the update changelog; this is IMPORTANT in making sure that your game can actually run
 6. Manually import any new mods, shader packs, or resource packs as instructed in the changelog
 
