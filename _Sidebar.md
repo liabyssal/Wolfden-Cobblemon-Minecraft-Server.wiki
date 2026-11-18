@@ -4,6 +4,8 @@
 # General Guides
 * [[Modpack Installation]]
 
+* [[Update Instructions]]
+
 * [[Data Transfer]]
 
 * [[Troubleshooting]]
