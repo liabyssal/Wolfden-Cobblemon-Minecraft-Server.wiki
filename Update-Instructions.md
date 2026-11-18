@@ -7,4 +7,4 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 5. Delete any mods that are listed in the update changelog; this is IMPORTANT in making sure that your game can actually run
 6. Manually import any new mods, shader packs, or resource packs as instructed in the changelog
 
-Note: If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"
+_Note: If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"_
