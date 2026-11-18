@@ -5,5 +5,5 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 3. On the "Update to version" drop-down menu, select the LATEST update at the very top of the list, then click "Update Pack"
 4. Make sure the Fabric loader version is 0.19.5
 5. Delete any mods that are listed in the update changelog; this is IMPORTANT in making sure that your game can actually run
-* If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"
+(If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version")
 6. Manually import any new mods, shader packs, or resource packs as instructed in the changelog
