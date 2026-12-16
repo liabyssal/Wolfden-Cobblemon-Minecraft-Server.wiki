@@ -1,12 +1,12 @@
 Since the server uses the Cobbleverse modpack with additional mods, the server gets updated when a new official version of Cobbleverse is released. These instructions will guide you through updating your client-side mods via Prism. Any additional mods that are not part of the server must be added on your own; this can be easily done by just adding the mods and their configs directly to your updated instance on Prism.
 # How To Update Modpack Via Prism Launcher to Cobbleverse 1.8.1
-## STEP 1: ALLOCATE MORE RAM
+## Step 1: Allocate More Ram
 1. Open Prism Launcher to the homescreen (the place with all of your instances)
 2. Click on ‘Settings’ and select the ‘Java‘ tab on the pop-up window
 3. Scroll down to the ‘Memory‘ section and make the following adjustments:
    * Minimum Memory Usage: 4096 MB
    * Maximum Memory Usage: 10240 MB
-## STEP 2: UPDATE THE MODPACK ON PRISM + REPLACE MOD FILES 
+## Step 2: Update The Modpack On Prism + Replace Mod Files 
 1. Open Prism Launcher to the homescreen
 2. Right-click on your previously used Cobbleverse modpack instance and select ‘Edit‘ from the drop-down menu
 3. Select the ‘Modrinth‘ tab on the pop-up window
