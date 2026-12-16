@@ -22,6 +22,7 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
    3) deleting ALL of the files in your instance’s ‘mod‘ and ‘config‘ folder, then transferring ALL of the files from the .zip file into those empty folders (MAKE SURE YOU PUT THEM IN THE RIGHT PLACE)
 10. Verify that your game is functional by launching your instance via Prism Launcher; if you can load in, you can join the server!
 11. It is recommended to modify/adjust your shaders and resource packs and keybinds if needed BEFORE you load into the game, since it takes a while for your client to process those changes; you might have to manually close your instance if your game takes a long time to load. 
+12. If you join the server and press 'E' to open your inventory, your screen will freeze for a few seconds before your inventory and REI menu open up. This is normal and only occurs because of how many new blocks I've added to the game ^_^
 ## Recommended Keybinds
 Since I added multiple new mods, there are going to be several keybind conflicts that you can unbind yourself by clicking on the keybind and pressing the 'Esc' key. Additionally, you can replace specific ones with an alternative keybind. I've listed recommendations below:
 * Pat Entity: Shift + Left Click
