@@ -1,10 +1,23 @@
-Since the server uses the Cobbleverse modpack with additional mods, the server gets updated when a new official version of Cobbleverse is released. These instructions will guide you through updating your client-side mods via Prism. Any additional mods that are not part of the server must be added on your own; this can be easily done by just adding the mods directly to your updated instance on Prism.
+Since the server uses the Cobbleverse modpack with additional mods, the server gets updated when a new official version of Cobbleverse is released. These instructions will guide you through updating your client-side mods via Prism. Any additional mods that are not part of the server must be added on your own; this can be easily done by just adding the mods and their configs directly to your updated instance on Prism.
 # How To Update Modpack Via Prism Launcher
-1. Right-click your original modded instance on Prism and select "Edit"
-2. Select the Modrinth tab so that the Cobbleverse modpack page is on your screen
-3. On the "Update to version" drop-down menu, select the LATEST update at the very top of the list, then click "Update Pack"
-4. Make sure the Fabric loader version is **0.19.5**
-5. Delete any mods that are listed in the update changelog; this is IMPORTANT in making sure that your game can actually run
-6. Manually add and download any new mods, shader packs, or resource packs as instructed in the changelog
+## STEP 1: ALLOCATE MORE RAM
+1. Open Prism Launcher to the homescreen (the place with all of your instances)
+2. Click on ‘Settings’ and select the ‘Java‘ tab on the pop-up window
+3. Scroll down to the ‘Memory‘ section and make the following adjustments:
+4. Minimum Memory Usage: 4096 MB
+5. Maximum Memory Usage: 10240 MB
+## STEP 2: UPDATE THE MODPACK ON PRISM + REPLACE MOD FILES 
+1. Open Prism Launcher to the homescreen
+2. Right-click on your previously used Cobbleverse modpack instance and select ‘Edit‘ from the drop-down menu
+3. Select the ‘Modrinth‘ tab on the pop-up window
+4. Update modpack version to latest one (COBBLEVERSE 1.8.1 for 1.21.1) by clicking ‘Update Pack‘
+5. Return to the homescreen, right-click on your updated instance, and select ‘Folder‘
+6. Open the ‘minecraft‘ folder to gain access to all of your instance’s files
+7. Download the .zip file containing the new mods and their configs
+8. Unzip the .zip file; there should be 2 folders: ‘mods‘ and ‘config‘
+Add the new mods and resource packs by either: 
+    1) cutting and pasting BOTH FOLDERS directly into your updated instance’s ‘minecraft‘ folder
+    2) deleting your instance’s ‘mod‘ and ‘config‘ folder before cutting and pasting BOTH FOLDERS folders into your modded instance’s ‘minecraft‘ folder
+9. Verify that your game is functional by launching your instance via Prism Launcher; if you can load in, you can join the server!
 
 _Note: If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"_
