@@ -16,7 +16,7 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 6. Open the ‘minecraft‘ folder to gain access to all of your instance’s files
 7. Download the .zip file containing the new mods and their configs
 8. Unzip the **Wolfden Cobbleverse 1.8.1** .zip file; there should be 2 folders: ‘mods‘ and ‘config‘
-9. Add the new mods and configs by either (DO **ONE** OF THESE ONLY):
+9. Completely **DELETE/REPLACE** all of the files in your 'mods' and 'configs' folder in your instance and ADD the new mods and configs using only **ONE** of these methods:
    1) cutting and pasting BOTH FOLDERS directly into your updated instance’s ‘minecraft‘ folder
    2) deleting your instance’s ‘mod‘ and ‘config‘ folder before cutting and pasting BOTH FOLDERS folders into your modded instance’s ‘minecraft‘ folder
    3) deleting ALL of the files in your instance’s ‘mod‘ and ‘config‘ folder, then transferring ALL of the files from the .zip file into those empty folders (MAKE SURE YOU PUT THEM IN THE RIGHT PLACE)
