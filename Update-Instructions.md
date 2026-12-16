@@ -21,5 +21,15 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
    2) deleting your instance’s ‘mod‘ and ‘config‘ folder before cutting and pasting BOTH FOLDERS folders into your modded instance’s ‘minecraft‘ folder
    3) deleting ALL of the files in your instance’s ‘mod‘ and ‘config‘ folder, then transferring ALL of the files from the .zip file into those empty folders (MAKE SURE YOU PUT THEM IN THE RIGHT PLACE)
 10. Verify that your game is functional by launching your instance via Prism Launcher; if you can load in, you can join the server!
+11. It is recommended to modify/adjust your shaders and resource packs and keybinds if needed BEFORE you load into the game, since it takes a while for your client to process those changes; you might have to manually close your instance if your game takes a long time to load. 
+## Recommended Keybinds
+Since I added multiple new mods, there are going to be several keybind conflicts that you can unbind yourself by clicking on the keybind and pressing the 'Esc' key. Additionally, you can replace specific ones with an alternative keybind. I've listed recommendations below:
+* Pat Entity: Shift + Left Click
+* Open Config Screen: Not Bound
+* Toggle Belt Lantern: Not Bound
+* Toggle Debug Gizmos: Not Bound
+* Open GEODE Settings: Not Bound
+* Party Shift Down: Not Bound
+* Party Shift Up: Not Bound
 
 _Note: If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"_
