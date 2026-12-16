@@ -1,5 +1,5 @@
 Since the server uses the Cobbleverse modpack with additional mods, the server gets updated when a new official version of Cobbleverse is released. These instructions will guide you through updating your client-side mods via Prism. Any additional mods that are not part of the server must be added on your own; this can be easily done by just adding the mods and their configs directly to your updated instance on Prism.
-# How To Update Modpack Via Prism Launcher
+# How To Update Modpack Via Prism Launcher to Cobbleverse 1.8.1
 ## STEP 1: ALLOCATE MORE RAM
 1. Open Prism Launcher to the homescreen (the place with all of your instances)
 2. Click on ‘Settings’ and select the ‘Java‘ tab on the pop-up window
