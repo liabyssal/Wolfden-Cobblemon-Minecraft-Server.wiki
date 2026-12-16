@@ -15,9 +15,9 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 6. Open the ‘minecraft‘ folder to gain access to all of your instance’s files
 7. Download the .zip file containing the new mods and their configs
 8. Unzip the .zip file; there should be 2 folders: ‘mods‘ and ‘config‘
-Add the new mods and resource packs by either: 
-    1) cutting and pasting BOTH FOLDERS directly into your updated instance’s ‘minecraft‘ folder
-    2) deleting your instance’s ‘mod‘ and ‘config‘ folder before cutting and pasting BOTH FOLDERS folders into your modded instance’s ‘minecraft‘ folder
+Add the new mods and resource packs by either:
+   1) cutting and pasting BOTH FOLDERS directly into your updated instance’s ‘minecraft‘ folder
+   2) deleting your instance’s ‘mod‘ and ‘config‘ folder before cutting and pasting BOTH FOLDERS folders into your modded instance’s ‘minecraft‘ folder
 9. Verify that your game is functional by launching your instance via Prism Launcher; if you can load in, you can join the server!
 
 _Note: If certain mods need to be changed to a specific version, you can change it by clicking on the "Mods" tab, right-clicking the mod in question, and select "Change Version"_
