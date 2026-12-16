@@ -6,7 +6,7 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 3. Scroll down to the ‘Memory‘ section and make the following adjustments:
    * **Minimum Memory Usage**: 4096 MiB
    * **Maximum Memory Usage**: 10240 MiB
-## Step 2: Update The Modpack On Prism + Replace Mod Files 
+## Step 2: Update The Modpack On Prism + Replace Modpack Files 
 1. Open Prism Launcher to the homescreen
 2. Right-click on your previously used Cobbleverse modpack instance and select ‘Edit‘ from the drop-down menu
 3. Select the ‘Modrinth‘ tab on the pop-up window
