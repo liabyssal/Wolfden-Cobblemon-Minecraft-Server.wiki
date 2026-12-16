@@ -15,3 +15,5 @@ You need to make a connection between your imported map and the instance’s aut
 Disable your shaders and log back in, then you can turn them back on.
 ### Concurrent Chunk Management Engine keeps telling me I have issues w/ Java 21!
 Fix the other mod incompatibilities that appear alongside the mod in the error message and this error will disappear.
+### When I try to play videos on my TV, there's no sound!
+Just close your game and relaunch it; the audio should return once your game is reset.
