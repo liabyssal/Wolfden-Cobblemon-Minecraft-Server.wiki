@@ -10,8 +10,8 @@ New players do not need to transfer over any data.
 5. Once these have been picked, click on the "options" button on the left and select "transfer"
 6. Keep the top row options the same (it should say smth like "any address" and "overworld", but change the bottom row to "-.-2-.25 (auto)" and either "Default - overworld *" or "Map 1 - overworld (auto)"
 7. Click on transfer → your old instance's waypoints should now be in the "auto" instance's waypoint list → this will allow you to /tp to your old waypoints
-8. Repeat steps 4-7 for the nether as well as the end so you can transfer all of your waypoints from each dimension
-9. If you try to /tp between dimensions, an error will pop up in red in the chat →  to get rid of this, press "n" again then go into options →  click on "add sub-world connection" then select "yes" → you will now be allowed to /tp between dimensions
+8. Repeat steps 4-7 for the Nether as well as the end so you can transfer all of your waypoints from each dimension
+9. If you try to /tp between dimensions, an error will pop up in red in the chat →  to get rid of this, press "N" again then go into options →  click on "add sub-world connection" then select "yes" → you will now be allowed to /tp between dimensions
 # Configuring Teleport Commands
 1. Open the minimap settings by pressing "N"
 2. Click the "Options" button on the top left of the screen
