@@ -23,6 +23,12 @@ Since the server uses the Cobbleverse modpack with additional mods, the server g
 10. Verify that your game is functional by launching your instance via Prism Launcher; if you can load in, you can join the server!
 11. It is recommended to modify/adjust your shaders and resource packs and keybinds if needed BEFORE you load into the game, since it takes a while for your client to process those changes; you might have to manually close your instance if your game takes a long time to load. 
 12. If you join the server and press 'E' to open your inventory, your screen will freeze for a few seconds before your inventory and REI menu open up. This is normal and only occurs because of how many new blocks I've added to the game ^_^ After the first time you open your inventory, it shouldn't freeze anymore since all of the blocks have been loaded.
+## REI Mod Error When Left-Clicking Items to View Recipes
+If you're attempting to view an item's recipe on the REI menu by left-clicking it and you receive an error in chat that says "Operator permissions are required to cheat items", that just means you need to DISABLE cheats in the REI menu:
+1. Press "E" to open up your inventory alongside your REI menu
+2. Hover over the gear icon right next to the REI search bar
+3. Click on the "Cheating" button to disable it
+4. Now you should be able to view recipes by left-clicking!
 ## Recommended Keybinds
 Since I added multiple new mods, there are going to be several keybind conflicts that you can unbind yourself by clicking on the keybind and pressing the 'Esc' key. Additionally, you can replace specific ones with an alternative keybind. I've listed recommendations below:
 * Pat Entity: Shift + Left Click
